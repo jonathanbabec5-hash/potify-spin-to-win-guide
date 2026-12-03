@@ -4,11 +4,23 @@
 
 | If you are… | Start here | Try this |
 | --- | --- | --- |
-| A participant | [Inspect the public route manifest](src/routes.json) | Distinguish the wheel and verification routes. |
+| A participant | [Follow a fictional entry and receipt](#a-fictional-entry-and-receipt) | Find the code accepted by the verification form. |
 | A developer | [Read the verification component](reference/pages/spin-verify.tsx) | Trace the fictional code handoff. |
 | An event organizer | [Explore the project tree](docs/DIRECTORY.md) | Check the documentation without assuming an event or prize is active. |
 
 [Complete repository directory tree](docs/DIRECTORY.md)
+
+### A fictional entry and receipt
+
+Imagine Rowan enters a practice drawing. The identifiers below are shortened illustrations. They cannot be submitted to the form.
+
+| What Rowan sees | What it means in this example |
+| --- | --- |
+| Entry code `aaaaa…11111` | Identifies an entry. A matching masked code in the recorded drawing identifies a selected entry. |
+| Winner receipt `bbbbb…22222` | The separate, full 64-character hexadecimal **receipt code** goes in the verification form. A recognized receipt shows the saved prize and claim status. |
+| Claim status `pending` | The saved claim has yet to be submitted. Only the signed-in winning account can submit its private claim while the claim window is open. |
+
+Someone viewing Rowan’s receipt can check the recorded status. A public QR or recognized receipt does not grant redemption rights or establish delivery. The [verification screen](reference/pages/spin-verify.tsx) also distinguishes an unrecognized code from a temporary service error.
 
 ## The wheel stops. What can a participant verify?
 
